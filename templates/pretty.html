@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  $for(css)$
+  <link rel="stylesheet" href="$css$">
+  $endfor$
+</head>
+<body>
+  <div class="cv">
+    <aside class="sidebar">
+      <div style="text-align:center;">
+        <img src="../assets/photo.png" class="photo" />
+      </div>
+
+      $contact$
+      $skills$
+      $languages$
+    </aside>
+    <main class="content">
+      $body$
+    </main>
+  </div>
+</body>
+</html>
